@@ -4,7 +4,7 @@ import { connectToDatabase } from '@/lib/mongoose'
 import { UserModel } from '@/models/User'
 
 // Gate on a shared invite code so the ledger stays among people you invited.
-const INVITE_CODE = process.env.INVITE_CODE ?? 'love'
+const INVITE_CODE = process.env.INVITE_CODE ?? 'coding'
 
 export async function POST(request: Request) {
   let body: unknown
